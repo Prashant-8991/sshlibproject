@@ -1,0 +1,8 @@
+[requires]
+libssh2/1.11.1
+drogon/1.9.12
+
+
+[generators]
+CMakeDeps
+CMakeToolchain
